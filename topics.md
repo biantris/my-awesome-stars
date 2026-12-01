@@ -243,6 +243,7 @@
 ## agents 
 
 - [Infisical/infisical](https://github.com/Infisical/infisical) - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
+- [superfly/flyctl](https://github.com/superfly/flyctl) - Fly CLI - Ship any app or agent to Fly.io in minutes.
 
 ## ai 
 
@@ -484,6 +485,7 @@
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [reviewdog/reviewdog](https://github.com/reviewdog/reviewdog) - 🐶 Automated code review tool integrated with any code analysis tools regardless of programming language
 - [t3-oss/create-t3-app](https://github.com/t3-oss/create-t3-app) - The best way to start a full-stack, typesafe Next.js app
+- [superfly/flyctl](https://github.com/superfly/flyctl) - Fly CLI - Ship any app or agent to Fly.io in minutes.
 - [infinitered/ignite](https://github.com/infinitered/ignite) - Infinite Red's battle-tested React Native project boilerplate, along with a CLI, component/model generators, and more! 9 years of continuous development and counting.
 - [google/zx](https://github.com/google/zx) - A tool for writing better scripts
 - [withfig/autocomplete](https://github.com/withfig/autocomplete) - IDE-style autocomplete for your existing terminal & shell
@@ -1572,6 +1574,7 @@
 
 ## others 
 
+- [noghartt/dungeonslash](https://github.com/noghartt/dungeonslash) - 
 - [LFSCamargo/orbit](https://github.com/LFSCamargo/orbit) - The controller-first game launcher for your Mac. Switch, Steam, Windows games through Orbit Wine and Apple's Game Porting Toolkit, and your Mac apps, in one beautiful library.
 - [samsantosb/How-to-Promises](https://github.com/samsantosb/How-to-Promises) - How to properly use Promises with examples
 - [microsoft/copilot-sdk](https://github.com/microsoft/copilot-sdk) - Multi-platform SDK for integrating GitHub Copilot Agent into apps and services
@@ -1790,7 +1793,6 @@
 - [Automattic/kue](https://github.com/Automattic/kue) - Kue is a priority job queue backed by redis, built for node.js.
 - [NicolasLopes7/zan-challenges-portal](https://github.com/NicolasLopes7/zan-challenges-portal) - 
 - [NicolasLopes7/tiny-background-job-redis-ts](https://github.com/NicolasLopes7/tiny-background-job-redis-ts) - creating a simple application to show how to use background jobs
-- [superfly/flyctl](https://github.com/superfly/flyctl) - Command line tools for fly.io services
 - [workos/awesome-developer-experience](https://github.com/workos/awesome-developer-experience) - 🤘 A curated list of DX (Developer Experience) resources
 - [TwilioDevEd/api-snippets](https://github.com/TwilioDevEd/api-snippets) - Code snippets for the Twilio API Documentation
 - [NicolasPereira/nodejs-api-tcc](https://github.com/NicolasPereira/nodejs-api-tcc) - API feita em NodeJS para cadastrar e gerenciar lista de compras
