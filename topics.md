@@ -183,6 +183,7 @@
 - [ruby](#ruby)
 - [rust](#rust)
 - [sass](#sass)
+- [science](#science)
 - [security](#security)
 - [security-tools](#security-tools)
 - [self-hosted](#self-hosted)
@@ -2346,6 +2347,10 @@
 - [sass/dart-sass](https://github.com/sass/dart-sass) - The reference implementation of Sass, written in Dart.
 - [webpack/sass-loader](https://github.com/webpack/sass-loader) - Compiles Sass to CSS
 - [mauvieira/tengen](https://github.com/mauvieira/tengen) - 🌹 Pretty website for a garden school
+
+## science 
+
+- [imteekay/machine-learning-research](https://github.com/imteekay/machine-learning-research) - ✨ AI/ML Research
 
 ## security 
 
