@@ -421,7 +421,7 @@
 - [koajs/ejs](https://github.com/koajs/ejs) - a koa view render middleware, support all feature of ejs
 - [DiegoTeles/react-base-webpack-config-ts](https://github.com/DiegoTeles/react-base-webpack-config-ts) - React v17.0.2 with TypeScript
 - [jgcmarins/rtl-everywhere](https://github.com/jgcmarins/rtl-everywhere) - [WIP] React Testing Library everywhere
-- [cboard-org/cboard](https://github.com/cboard-org/cboard) - Free, open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 50+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Wind
+- [cboard-org/cboard](https://github.com/cboard-org/cboard) - Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 50+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.
 - [sibelius/graphql-mock-api](https://github.com/sibelius/graphql-mock-api) - A GraphQL mock to any GraphQL schema
 - [daniloab/covid19-explicado](https://github.com/daniloab/covid19-explicado) - Repositório criado com o intuito de explicar, conscientizar e alertar a população sobre o vírus que gerou a pandemia.
 - [google/data-layer-helper](https://github.com/google/data-layer-helper) - JavaScript library for working with dataLayer message queues.
