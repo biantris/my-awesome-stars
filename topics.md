@@ -1352,6 +1352,7 @@
 
 ## mcp 
 
+- [YudiG12/second-brain-mcp](https://github.com/YudiG12/second-brain-mcp) - My notes in every AI client: a remote MCP server on Cloudflare (Artifacts, Durable Objects, Queues, Workflows, D1, Vectorize, OAuth)
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 
 ## mcp-server 
@@ -1676,7 +1677,7 @@
 - [SouJunior-Labs/project-list](https://github.com/SouJunior-Labs/project-list) - List of projects SouJunior Labs
 - [felixmosh/bull-board](https://github.com/felixmosh/bull-board) - 🎯 Queue background jobs inspector
 - [NicolasPereira/estudos-docker](https://github.com/NicolasPereira/estudos-docker) - Repositório que visa centralizar meus estudos sobre docker
-- [antfu-collective/icones](https://github.com/antfu-collective/icones) - ⚡️ Icon Explorer with Instant searching, powered by Iconify
+- [made-in-common/icones](https://github.com/made-in-common/icones) - ⚡️ Icon Explorer with Instant searching, powered by Iconify
 - [Grubba27/golings-site](https://github.com/Grubba27/golings-site) - Golings website
 - [rajasegar/cl-warehouse](https://github.com/rajasegar/cl-warehouse) - A sample Warehouse management app in Common Lisp
 - [fukamachi/mito](https://github.com/fukamachi/mito) - An ORM for Common Lisp with migrations, relationships and PostgreSQL support
