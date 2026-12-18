@@ -2242,7 +2242,7 @@
 - [remotion-dev/template-three](https://github.com/remotion-dev/template-three) - ⚛️  🎥 3️⃣  A minimal boilerplate for Remotion + React Three Fiber
 - [relay-tools/relay-hooks](https://github.com/relay-tools/relay-hooks) - Use Relay as React hooks
 - [jgcmarins/rtl-everywhere](https://github.com/jgcmarins/rtl-everywhere) - [WIP] React Testing Library everywhere
-- [cboard-org/cboard](https://github.com/cboard-org/cboard) - Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 50+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.
+- [cboard-org/cboard](https://github.com/cboard-org/cboard) - Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 40+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.
 - [filippobarcellos/instagram-clone-react](https://github.com/filippobarcellos/instagram-clone-react) - Instagram clone built with React & Node.js
 - [meta/docusaurus](https://github.com/meta/docusaurus) - Easy to maintain open source documentation websites.
 - [tgmarinho/README-ecoleta](https://github.com/tgmarinho/README-ecoleta) - 🎁  Três modelos de README com o Projeto criados para o blog da @Rocketseat 🚀
@@ -2491,7 +2491,7 @@
 
 ## text-to-speech 
 
-- [cboard-org/cboard](https://github.com/cboard-org/cboard) - Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 50+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.
+- [cboard-org/cboard](https://github.com/cboard-org/cboard) - Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 40+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.
 
 ## twitter 
 
