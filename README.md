@@ -1041,7 +1041,7 @@
 - [erictaylor/yarr](https://github.com/erictaylor/yarr) - A React router library enabling the render-as-you-fetch concurrent UI pattern.
 - [LauraBeatris/graphql-academy](https://github.com/LauraBeatris/graphql-academy) - Repository with all the code references from my workshop called "GraphQL Academy"
 - [sibelius/sequence-js](https://github.com/sibelius/sequence-js) - Sequence JavaScript Implementation
-- [microapps/gatsby-plugin-react-i18next](https://github.com/microapps/gatsby-plugin-react-i18next) - Easily translate your Gatsby website into multiple languages
+- [MONEI/gatsby-plugin-react-i18next](https://github.com/MONEI/gatsby-plugin-react-i18next) - Easily translate your Gatsby website into multiple languages
 - [deckgo/deckdeckgo](https://github.com/deckgo/deckdeckgo) - The web open source editor for presentations
 - [sibelius/ccsseraphini](https://github.com/sibelius/ccsseraphini) - cc @sseraphini
 - [blipapp/vite-ssr-starter](https://github.com/blipapp/vite-ssr-starter) - A server-side-rendered project that leverages Vite, Relay, Prisma, and GiraphQL.
