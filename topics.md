@@ -261,7 +261,7 @@
 - [di-sukharev/opencommit](https://github.com/di-sukharev/opencommit) - top #1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports local Ollama models too
 - [n8n-io/n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 - [Dpbm/dreambooth-tutorial](https://github.com/Dpbm/dreambooth-tutorial) - Crie imagens suas usando IA de forma fácil
-- [lucasm/skills](https://github.com/lucasm/skills) - 🟡⚙️ My AI skills
+- [lucasm/skills](https://github.com/lucasm/skills) - 🟡⚙️ Free AI skills to audit Web Apps for AI readiness, SEO, performance, security, accessibility, and more.
 
 ## ai-agents 
 
@@ -342,7 +342,7 @@
 ## artificial-intelligence 
 
 - [di-sukharev/opencommit](https://github.com/di-sukharev/opencommit) - top #1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports local Ollama models too
-- [lucasm/skills](https://github.com/lucasm/skills) - 🟡⚙️ My AI skills
+- [lucasm/skills](https://github.com/lucasm/skills) - 🟡⚙️ Free AI skills to audit Web Apps for AI readiness, SEO, performance, security, accessibility, and more.
 
 ## automation 
 
@@ -1592,6 +1592,8 @@
 
 ## others 
 
+- [Rastrian/blog](https://github.com/Rastrian/blog) - simple ocaml blog that reads the issues with filtering + CF tunnels
+- [samsantosb/ship-it](https://github.com/samsantosb/ship-it) - ship-it - an idea-to-merged-PR delivery pipeline for any coding agent (Claude Code, Kiro, opencode, Codex, Gemini CLI, Cursor...): 7 skills, 6 shared contracts.
 - [noghartt/dungeonslash](https://github.com/noghartt/dungeonslash) - 
 - [LFSCamargo/orbit](https://github.com/LFSCamargo/orbit) - The controller-first game launcher for your Mac. Switch, Steam, Windows games through Orbit Wine and Apple's Game Porting Toolkit, and your Mac apps, in one beautiful library.
 - [samsantosb/How-to-Promises](https://github.com/samsantosb/How-to-Promises) - How to properly use Promises with examples
@@ -2406,7 +2408,7 @@
 
 ## skills 
 
-- [lucasm/skills](https://github.com/lucasm/skills) - 🟡⚙️ My AI skills
+- [lucasm/skills](https://github.com/lucasm/skills) - 🟡⚙️ Free AI skills to audit Web Apps for AI readiness, SEO, performance, security, accessibility, and more.
 
 ## solidity 
 
